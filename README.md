@@ -118,3 +118,8 @@ O usuário permanece responsável pela validação final dos valores.
 Versão inicial funcional.
 
 Projeto em desenvolvimento contínuo.
+
+## Licença
+
+Copyright (c) 2026 Vanessa GLdev. Distribuído sob a licença MIT. Veja o arquivo
+[LICENSE](LICENSE).

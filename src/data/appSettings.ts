@@ -9,15 +9,15 @@ export type AppSettings = {
 
 // Ao alterar algum valor abaixo, mude também DEFAULTS_VERSION: assim os
 // ajustes que cada usuário salvou sobre os valores antigos são descartados.
-export const DEFAULTS_VERSION = '2026-10'
+export const DEFAULTS_VERSION = '2027-01'
 
 export const DEFAULT_SETTINGS: AppSettings = {
-  ufesp: 38.42,
-  salarioMinimo: 1621,
-  postal: 34.35,
-  oficialDeslocamento: 115.26,
-  oficialRemoto: 38.42,
-  oficialComplemento: 76.84,
+  ufesp: 40.07,
+  salarioMinimo: 1743,
+  postal: 35.75,
+  oficialDeslocamento: 120.21,
+  oficialRemoto: 40.07,
+  oficialComplemento: 80.14,
 }
 
 const STORAGE_KEY = 'orcamento-custas-settings'

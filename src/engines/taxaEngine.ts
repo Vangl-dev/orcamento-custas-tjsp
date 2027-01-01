@@ -56,8 +56,10 @@ export function calcularTaxaJudiciaria({
     tipoAcao === 'penalPrivada'
   ) {
     return {
-      valor: 100 * settings.ufesp,
-      fundamento: 'Ação penal privada',
+      valor: 50 * settings.ufesp,
+      fundamento: 'Ação penal privada (art. 4º, § 9º, b, Lei 11.608/2003)',
+      observacao:
+        'São 50 UFESPs na distribuição; outras 50 UFESPs são devidas se houver recurso.',
     }
   }
 

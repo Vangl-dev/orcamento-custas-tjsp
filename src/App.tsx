@@ -27,7 +27,7 @@ function App() {
   useEffect(() => {
     saveSettings(settings)
   }, [settings])
-  const [year] = useState(2026)
+  const [year] = useState(2027)
 
   const [correctionTable, setCorrectionTable] =
     useState<CorrectionTableData | null>(null)

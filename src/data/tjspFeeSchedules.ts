@@ -39,7 +39,7 @@ export const TJSP_FEE_SCHEDULES: Record<string, FeeRule> = {
 
   execucao: {
     kind: 'percentual',
-    percentual: 0.01,
+    percentual: 0.02,
     minimoUfesp: 5,
     maximoUfesp: 3000,
     fundamento: 'Execução de título extrajudicial',
@@ -65,7 +65,7 @@ export const TJSP_FEE_SCHEDULES: Record<string, FeeRule> = {
   },
   penalPrivada: {
     kind: 'fixaUfesp',
-    ufesp: 100,
-    fundamento: 'Ação penal privada',
+    ufesp: 50,
+    fundamento: 'Ação penal privada (art. 4º, § 9º, b, Lei 11.608/2003)',
   },
 }
